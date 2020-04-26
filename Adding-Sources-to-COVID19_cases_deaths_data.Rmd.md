@@ -2,7 +2,7 @@ Run the first two chunks to load the rex_clean function, the admin0, admin1, adm
 
 In the country section:
 - Read in the relevant data file as `openXX` where "XX" is the [ISO31661 country code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2). 
-- Change into `openXX_long` with the following transformation: (see [dateformat](https://www.rdocumentation.org/packages/lubridate/versions/1.7.4/topics/ymd))
+- Change into date-location format `openXX_long` with the following transformation: (see [dateformat](https://www.rdocumentation.org/packages/lubridate/versions/1.7.4/topics/ymd))
 ```{r}
 openXX_long <- openXX %>%
                 # mutate(date_asdate = [dateformat]([datecolumn])) %>% 
