@@ -23,9 +23,11 @@ openXX_long <- openXX %>%
                  rex_admin_function()
 ```
 
-Example countries depending on 
+Example countries depending on format or issue:
+- each state has its own column or multiple columns: Mexico
+
 
 #### Step 4: create the file for joining
-In the country, section create a joining file `forjoining_openXX`. Create a dataset column and select the necessary columns (dataset, gid, geonameid, wikidata_id, date_asdate, confirmed, deaths, people_test, tested_people, tested_samples).
+Create a joining file `forjoining_openXX`. Create a dataset column and select the necessary columns (dataset, gid, geonameid, wikidata_id, date_asdate, confirmed, deaths, people_test, tested_people, tested_samples).
 
-
+#### Step 5: Add to "Mung It all Together"
