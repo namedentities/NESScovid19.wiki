@@ -8,7 +8,7 @@ Run the first two chunks to load the rex_clean function, the admin0, admin1, adm
 Read in the relevant data file as `openXX` where "XX" is the [ISO31661 country code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2). 
 
 #### Step 3: get into long format
-Get it into date-location format and then create the admin columns and apply the rex_admin_function. The following chunk of code can be used as a template. [Link for date formats](https://www.rdocumentation.org/packages/lubridate/versions/1.7.4/topics/ymd).
+Get it into date-location format and get the locations into ISO31661 codes. Then create the admin columns and apply the rex_admin_function. The following chunk of code can be used as a template. [Link for date formats](https://www.rdocumentation.org/packages/lubridate/versions/1.7.4/topics/ymd).
 
 ```{r}
 openXX_long <- openXX %>%
