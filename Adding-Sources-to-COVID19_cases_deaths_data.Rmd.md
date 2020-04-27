@@ -5,11 +5,11 @@ To add a source we ultimately want long file where each row is a place-date and 
 Run the first two chunks to load the rex_clean function, the admin0, admin1, admin2 datasets, and the needed packages. 
 
 #### Step 2: Load the country file
-In the country section:
-- Read in the relevant data file as `openXX` where "XX" is the [ISO31661 country code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2). 
+Read in the relevant data file as `openXX` where "XX" is the [ISO31661 country code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2). 
 
 #### Step 3: get into long format
-- get it into date-location format and then create the admin columns and apply the rex_admin_function. The following chunk of code can be used as a template. [Link for date formats](https://www.rdocumentation.org/packages/lubridate/versions/1.7.4/topics/ymd).
+Get it into date-location format and then create the admin columns and apply the rex_admin_function. The following chunk of code can be used as a template. [Link for date formats](https://www.rdocumentation.org/packages/lubridate/versions/1.7.4/topics/ymd).
+
 ```{r}
 openXX_long <- openXX %>%
                 # code to get into long format %>% 
@@ -23,5 +23,7 @@ openXX_long <- openXX %>%
                  rex_admin_function()
 ```
 
+#### Step 4: create the file for joining
+In the country, section create a joining file `forjoining_openXX`. Create a dataset column and select the necessary columns (dataset, gid, geonameid, wikidata_id, date_asdate, confirmed, deaths, people_test, tested_people, tested_samples).
 
 
