@@ -1,12 +1,19 @@
+To add a source we ultimately want long file where each row is a place-date and the columns are "confirmed", "deaths", "people_test", "tested_people", and "tested_samples".
+
+
+#### Step 1: initiation
 Run the first two chunks to load the rex_clean function, the admin0, admin1, admin2 datasets, and the needed packages. 
 
+#### Step 2: Load the country file
 In the country section:
 - Read in the relevant data file as `openXX` where "XX" is the [ISO31661 country code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2). 
-- Change into date-location format `openXX_long` with the following transformation: (see [dateformat](https://www.rdocumentation.org/packages/lubridate/versions/1.7.4/topics/ymd))
+
+#### Step 3: get into long format
+- get it into date-location format and then create the admin columns and apply the rex_admin_function. The following chunk of code can be used as a template. [Link for date formats](https://www.rdocumentation.org/packages/lubridate/versions/1.7.4/topics/ymd).
 ```{r}
 openXX_long <- openXX %>%
-                # mutate(date_asdate = [dateformat]([datecolumn])) %>% 
-                mutate(date_asdate = ymd(date)) %>% 
+                # code to get into long format %>% 
+                mutate(date_asdate = ymd(date)) %>% # mutate(date_asdate = [dateformat]([datecolumn]))
                  mutate(admin0_name_original=[column/string/blank]) %>%
                  mutate(admin1_name_original=[column/string/blank])  %>%
                  mutate(admin2_name_original=[column/string/blank])  %>%
