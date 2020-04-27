@@ -23,6 +23,8 @@ openXX_long <- openXX %>%
                  rex_admin_function()
 ```
 
+Example countries depending on 
+
 #### Step 4: create the file for joining
 In the country, section create a joining file `forjoining_openXX`. Create a dataset column and select the necessary columns (dataset, gid, geonameid, wikidata_id, date_asdate, confirmed, deaths, people_test, tested_people, tested_samples).
 
