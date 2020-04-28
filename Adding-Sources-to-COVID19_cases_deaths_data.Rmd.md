@@ -1,4 +1,4 @@
-To add a source we ultimately want long file where each row is a place-date and the columns are "confirmed", "deaths", "people_test", "tested_people", and "tested_samples".
+To add a source we ultimately want long file where each row is a place-date and the columns are named "confirmed", "deaths", "people_test", "tested_people", and "tested_samples" and represent the cumulative values.
 
 
 #### Step 1: initiation
